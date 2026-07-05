@@ -1,0 +1,118 @@
+/* ===========================
+   SDIT MAKARIMAL AKHLAQ
+   Style.css
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f8f3d,#28a745);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:20px;
+}
+
+.container{
+    width:100%;
+    max-width:420px;
+    background:#ffffff;
+    border-radius:20px;
+    text-align:center;
+    padding:35px 25px;
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+}
+
+.logo{
+    width:140px;
+    margin-bottom:20px;
+}
+
+h1{
+    color:#0f8f3d;
+    font-size:28px;
+    margin-bottom:10px;
+}
+
+h2{
+    color:#333;
+    font-size:18px;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    color:#666;
+    margin-bottom:30px;
+    font-size:15px;
+}
+
+.btn,
+.btn-install{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:18px;
+    font-weight:bold;
+    transition:.3s;
+    margin-bottom:15px;
+}
+
+.btn{
+    background:#0f8f3d;
+    color:white;
+}
+
+.btn:hover{
+    background:#0b6d2f;
+    transform:translateY(-2px);
+}
+
+.btn-install{
+    background:#2196F3;
+    color:white;
+}
+
+.btn-install:hover{
+    background:#1565C0;
+    transform:translateY(-2px);
+}
+
+footer{
+    margin-top:25px;
+    color:#777;
+    font-size:13px;
+}
+
+/* Tampilan HP */
+@media(max-width:480px){
+
+.container{
+    padding:25px 18px;
+}
+
+.logo{
+    width:110px;
+}
+
+h1{
+    font-size:22px;
+}
+
+h2{
+    font-size:16px;
+}
+
+.btn,
+.btn-install{
+    font-size:16px;
+}
+
+}
